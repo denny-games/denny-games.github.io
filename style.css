@@ -1,0 +1,50 @@
+:root {
+  --bg: #0e1838;
+  --line: rgba(255,255,255,.08);
+  --blue-light: #5fb0ff;
+  --ink: #ffffff;
+  --ink-soft: #b4c1e2;
+}
+* { box-sizing: border-box; min-width: 0; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column;
+}
+a { color: inherit; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { width: min(1100px, 90%); margin: 0 auto; }
+
+/* Home: centered logo */
+.center { flex: 1; display: grid; place-items: center; padding: 60px 20px; }
+.hero-logo { width: min(420px, 72vw); height: auto; display: block; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); padding: 44px 0 28px; color: var(--ink-soft); font-size: 1rem; }
+.foot-cols { display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; gap: 30px 120px; }
+.foot-cols h4 { font-family: "Fredoka", "Nunito", sans-serif; font-weight: 700; font-size: 1.15rem; color: #fff; margin: 0 0 16px; }
+.foot-cols ul { list-style: none; margin: 0; padding: 0; }
+.foot-cols li { margin-bottom: 14px; }
+.foot-cols a { text-decoration: none; }
+.foot-cols a:hover { color: #fff; }
+.company { margin: 26px 0 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: .82rem; opacity: .8; text-align: center; }
+/* removed */ .unused-lang {
+  border: 1px solid rgba(255,255,255,.3); background: transparent; color: var(--ink-soft);
+  border-radius: 999px; padding: 5px 14px; font: inherit; font-weight: 700; font-size: .82rem; cursor: pointer;
+}
+/* */ .unused-lang:hover { color: #fff; border-color: var(--blue-light); }
+
+/* Policy pages */
+.doc-header { padding: 26px 0; text-align: center; border-bottom: 1px solid var(--line); }
+.doc-header img { height: 34px; width: auto; display: inline-block; }
+.page { flex: 1; max-width: 760px; padding: 50px 0 70px; }
+.page h1 { font-family: "Fredoka", "Nunito", sans-serif; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.1; margin: 0 0 6px; }
+.page h2 { font-family: "Fredoka", "Nunito", sans-serif; font-size: 1.35rem; margin: 1.8em 0 .5em; }
+.page h3 { font-size: 1.05rem; margin: 1.4em 0 .3em; }
+.page p { color: var(--ink-soft); margin: 0 0 1em; }
+.page b { color: #fff; }
+.page a { color: var(--blue-light); }
+.updated { font-size: .9rem; opacity: .8; }
+.lang-divider { border: 0; border-top: 1px solid var(--line); margin: 60px 0 50px; }
+
+@media (max-width: 520px) { .foot-cols { grid-template-columns: 1fr; justify-content: start; } }
